@@ -1,0 +1,14 @@
+.streamlit/secrets.toml
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+env/
+ENV/
+*.twb
+*.twbr
+*.zip
+Hackaton/
